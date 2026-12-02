@@ -74,6 +74,13 @@ const FICHES = [
     auteur: "Amir"
   },
 
+ {
+    titre: "Révisions",
+    catégorie: "Travail régulier",
+    texte: "Toujours travailles, révises toujours pour être à jour",
+    auteur: "Youssef"
+  },
+
   {
     titre: "Révision",
     categorie: "Bons plans",
@@ -130,12 +137,6 @@ const FICHES = [
     auteur: "Youssef"
   },
   
-  {
-    titre: "Révisions",
-    catégorie: "Travail régulier",
-    texte: "Toujours travailles, révises toujours pour être à jour",
-    auteur: "Youssef"
-  },
 
   {
     titre: "Manger sans se ruiner",
