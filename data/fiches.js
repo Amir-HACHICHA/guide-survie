@@ -30,6 +30,13 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
   {
+    titre: "Venir en transport",
+    categorie: "Vie pratique",
+    texte: "Évitez le bus de 8h, il est toujours plein. Partez 15 minutes plus tôt pour arriver à l'heure en cours.",
+    auteur: "Iskander"
+  },
+
+  {
 
     titre: "Revoir ses cours régulièrement",
     categorie: "Études",
