@@ -70,6 +70,7 @@ const FICHES = [
     texte: "Il faut faire du sport.",
     auteur: "Amir"
   },
+
   {
     titre: "Révision",
     categorie: "Bons plans",
@@ -116,12 +117,6 @@ const FICHES = [
     titre: "Sortir au tableau n'est pas un piège",
     categorie: "La participation en classe",
     texte: "N'aie pas peur de sortir au tableau, car tu vas mieux apprendre.",
-    auteur: "Youssef"
-  },
-  {
-    titre: "Révisions",
-    catégorie: "Travail régulier",
-    texte: "Travaille toujours et révise régulièrement pour être à jour.",
     auteur: "Youssef"
   },
   {
