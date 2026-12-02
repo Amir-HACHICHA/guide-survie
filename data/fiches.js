@@ -3,7 +3,6 @@
 
    Chaque fiche est un bloc entre accolades { }, séparé du suivant
    par une virgule. Pour en ajouter une, copiez ce modèle :
-
      {
        titre: "Le titre de votre fiche",
        categorie: "Vie pratique",
@@ -30,23 +29,21 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
   {
-
     titre: "Revoir ses cours régulièrement",
     categorie: "Études",
-    texte: "Relisez vos notes d'Analyse et d'Algèbre le soir même pour ancrer les définitions et théorèmes           dans votre mémoire à long terme.",
+    texte: "Relisez vos notes d'Analyse et d'Algèbre le soir même pour ancrer les définitions et théorèmes dans votre mémoire à long terme.",
     auteur: "zitouna"
   },
   {
-    titre: "Acitivité dans les clubs",
+    titre: "Activité dans les clubs",
     categorie: "Vie asso",
-    texte: "Veillez à rester actif dans les clubs que vous avez rejoint pour ne pas vous faire exclure.",
+    texte: "Veillez à rester actif dans les clubs que vous avez rejoints pour ne pas vous faire exclure.",
     auteur: "Adli"
   },
-
   {
     titre: "Réserver une salle de travail",
     categorie: "Vie pratique",
-    texte: "Anticipez la réservation d'une salle en groupe via l'administration pour vos sessions de révisions intensives au calme.",
+    texte: "Anticipez la réservation d'une salle en groupe via l'administration pour vos sessions de révision intensives au calme.",
     auteur: "zitouna"
   },
   {
@@ -55,7 +52,7 @@ const FICHES = [
     texte: "Prendre des pauses, c'est important : le jardin est le lieu parfait pour se ressourcer.",
     auteur: "zitouna"
   },
- {
+  {
     titre: "Le repaire de la buvette",
     categorie: "Bons plans",
     texte: "Profitez de la pause entre deux cours pour faire le plein d'énergie et échanger avec les autres étudiants autour d'un café.",
@@ -70,92 +67,79 @@ const FICHES = [
   {
     titre: "Sport",
     categorie: "Vie pratique",
-    texte: "Faut faire du sport.",
+    texte: "Il faut faire du sport.",
     auteur: "Amir"
   },
-
   {
     titre: "Révision",
     categorie: "Bons plans",
-    texte: "faut etre à jour",
+    texte: "Il faut être à jour.",
     auteur: "Amir"
   },
   {
-    titre: "CONFIANCE",
+    titre: "Confiance",
     categorie: "Vie pratique",
-    texte: "Il faut etre confiant.",
+    texte: "Il faut être confiant.",
     auteur: "Amir"
   },
-
-
   {
     titre: "Arriver avant 8h30",
     categorie: "Transport",
     texte: "Entre 8h30 et 9h, le trajet double de durée. Partir vingt minutes plus tôt vous en fait gagner quarante.",
     auteur: "L'équipe pédagogique"
   },
-  
   {
     titre: "Tips",
     categorie: "Études",
-    texte: "Toujours rester perseverant.",
+    texte: "Toujours rester persévérant.",
     auteur: "Adli"
   },
-  
   {
-    titre: "wikimasters",
+    titre: "Wikimasters",
     categorie: "Jeux",
-    texte: "Si vous avez Charlie Kirk, appelez-moi",
+    texte: "Si vous avez Charlie Kirk, appelez-moi.",
     auteur: "Adli"
   },
-
   {
     titre: "Le premier rang n'est pas un piège",
     categorie: "Études",
     texte: "On y comprend mieux, on y pose plus de questions, et on y sort avec moins de choses à revoir le soir.",
     auteur: "L'équipe pédagogique"
   },
-
   {
-    titre: "Les intéractions sociales",
+    titre: "Les interactions sociales",
     categorie: "Vie pratique",
-    texte: "Ne sois pas timide, interagis avec les autres et agrandit ton cercle sociale",
+    texte: "Ne sois pas timide, interagis avec les autres et agrandis ton cercle social.",
     auteur: "Youssef"
   },
-
   {
     titre: "Sortir au tableau n'est pas un piège",
     categorie: "La participation en classe",
-    texte: "N'aies pas peur pour sortir au tableau, car tu vas apprendre mieux.",
+    texte: "N'aie pas peur de sortir au tableau, car tu vas mieux apprendre.",
     auteur: "Youssef"
   },
-  
   {
     titre: "Révisions",
     catégorie: "Travail régulier",
-    texte: "Toujours travailles, révises toujours pour être à jour",
+    texte: "Travaille toujours et révise régulièrement pour être à jour.",
     auteur: "Youssef"
   },
-
   {
     titre: "Manger sans se ruiner",
     categorie: "Bons plans",
     texte: "Les sandwicheries de la rue derrière sont deux fois moins chères qu'en face du campus, à cinq minutes à pied.",
     auteur: "L'équipe pédagogique"
   },
-
   {
     titre: "Poser sa question tout de suite",
     categorie: "Études",
     texte: "Une incompréhension non traitée en cours devient une heure de travail le soir. Le calcul est vite fait.",
     auteur: "L'équipe pédagogique"
   },
-
-  // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
   {
-    titre: "Education",
+    titre: "Éducation",
     categorie: "Comportement",
-    texte: "Faut etre dicsipliné et à jour ",
+    texte: "Il faut être discipliné et à jour.",
     auteur: "Amir"
   },
   {
@@ -164,39 +148,37 @@ const FICHES = [
     texte: "Il faut toujours avoir le sourire.",
     auteur: "L'équipe pédagogique"
   },
-  { 
+  {
     titre: "Pose des questions",
     categorie: "Compréhension",
-    texte: "Il faut toujours poser des questions si une notions est n'est pas comprise",
+    texte: "Il faut toujours poser des questions si une notion n'est pas comprise.",
     auteur: "Youssef"
   },
   {
-    titre: "Attention!",
-    categorie: "protection et sécurité",
-    texte: "Les escaliers à l'entrée sont glissants, faites gaffe ;)",
+    titre: "Attention !",
+    categorie: "Protection et sécurité",
+    texte: "Les escaliers à l'entrée sont glissants, faites attention !",
     auteur: "Adli"
   },
   {
-    titre: "Développemnt personnel",
+    titre: "Développement personnel",
     categorie: "Confiance",
-    texte: "N'aies jamais peur",
+    texte: "N'aie jamais peur.",
     auteur: "Youssef"
   },
   {
     titre: "Contact et interaction",
     categorie: "Social",
-    texte: "N'hesite pas a communiquer agir, sociabiliser et surtout demander conseils aux etudiants plus grands.",
+    texte: "N'hésite pas à communiquer, à agir, à sociabiliser et surtout à demander conseil aux étudiants des années supérieures.",
     auteur: "Zitouna"
   },
   {
     titre: "Vie sociale",
     categorie: "Clubs",
-    texte: "Faut rejoindre des clubs.",
+    texte: "Il faut rejoindre des clubs.",
     auteur: "Amir"
   },
-    
- 
 
-   // ===== FIN DE VOS FICHES =====
+  // ===== FIN DE VOS FICHES =====
 
 ];
