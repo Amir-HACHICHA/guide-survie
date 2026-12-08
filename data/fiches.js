@@ -32,7 +32,7 @@ const FICHES = [
     titre: "Revoir ses cours régulièrement",
     categorie: "Études",
     texte: "Relisez vos notes d'Analyse et d'Algèbre le soir même pour ancrer les définitions et théorèmes dans votre mémoire à long terme.",
-    auteur: "zitouna"
+    auteur: "Zitouna"
   },
   {
     titre: "Activité dans les clubs",
@@ -44,19 +44,19 @@ const FICHES = [
     titre: "Réserver une salle de travail",
     categorie: "Vie pratique",
     texte: "Anticipez la réservation d'une salle en groupe via l'administration pour vos sessions de révision intensives au calme.",
-    auteur: "zitouna"
+    auteur: "Zitouna"
   },
   {
     titre: "Le jardin du campus",
     categorie: "Endroits de repos",
     texte: "Prendre des pauses, c'est important : le jardin est le lieu parfait pour se ressourcer.",
-    auteur: "zitouna"
+    auteur: "Zitouna"
   },
   {
     titre: "Le repaire de la buvette",
     categorie: "Bons plans",
     texte: "Profitez de la pause entre deux cours pour faire le plein d'énergie et échanger avec les autres étudiants autour d'un café.",
-    auteur: "zitouna"
+    auteur: "Zitouna"
   },
   {
     titre: "Le distributeur du deuxième",
