@@ -60,3 +60,6 @@ Consultez le [mur des pannes](https://liliasfaxi.github.io/git-tp-dauphine/panne
 
 ## AJOUTEZ VOTRE NOM CI-DESSOUS
 Zitouna
+## Remerciements
+
+Merci pour votre attention
