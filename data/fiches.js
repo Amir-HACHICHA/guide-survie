@@ -95,12 +95,6 @@ const FICHES = [
     auteur: "Adli"
   },
   
-  {
-    titre: "wikimasters",
-    categorie: "Jeux",
-    texte: "Si vous avez Charlie Kirk, appelez-moi",
-    auteur: "Adli"
-  },
 
   {
     titre: "Le premier rang n'est pas un piège",
