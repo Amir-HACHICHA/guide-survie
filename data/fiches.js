@@ -95,12 +95,7 @@ const FICHES = [
     texte: "Toujours rester persévérant.",
     auteur: "Adli"
   },
-  {
-    titre: "Wikimasters",
-    categorie: "Jeux",
-    texte: "Si vous avez Charlie Kirk, appelez-moi.",
-    auteur: "Adli"
-  },
+
   {
     titre: "Le premier rang n'est pas un piège",
     categorie: "Études",
