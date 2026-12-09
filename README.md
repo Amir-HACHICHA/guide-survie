@@ -59,6 +59,10 @@ Consultez le [mur des pannes](https://liliasfaxi.github.io/git-tp-dauphine/panne
 - [La documentation de Git](https://git-scm.com/doc)
 
 ---
+## Projet 
+
+- Pour les nouvels étudiants de Tunis Dauphine, vous allez trouver un ensemble de conseils qui vous aideront à mieux   s'intégrer dans la vie éstudiantine et élargir votre réseau. Les conseils sont organisé d'une manière lisible.
+
 
 ## AJOUTEZ VOTRE NOM CI-DESSOUS
 Zitouna
