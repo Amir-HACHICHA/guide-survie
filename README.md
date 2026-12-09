@@ -39,6 +39,7 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 
 <!-- ===== - Amir Hachicha - étudiant ===== -->
 
+- Mehdi Zitouna — étudiant
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
 ---
